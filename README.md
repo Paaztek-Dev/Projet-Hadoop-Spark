@@ -2,7 +2,7 @@
 
 Pipeline : **Kafka → Spark Structured Streaming → HDFS (Parquet) → MongoDB → Gephi**, modèle **Spark MLlib** (Régression Logistique vs Random Forest) et **agent LLM** local (`qwen3.8:27b` via Ollama) qui explique les alertes et rédige l'email client.
 
-Dataset : [PaySim](https://www.kaggle.com/datasets/ealaxi/paysim1) (non versionné, 494 Mo) : décompresser le CSV et le renommer `data/paysim.csv`.
+Dataset : [PaySim](https://www.kaggle.com/datasets/ealaxi/paysim1) : décompresser le CSV et le renommer `data/paysim.csv`.
 
 ## Arborescence
 ```
