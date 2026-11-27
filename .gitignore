@@ -1,0 +1,8 @@
+# Dataset PaySim (494 Mo, à télécharger sur Kaggle : voir README)
+data/
+# Originaux non recadrés des captures Gephi
+gephi/captures/originaux/
+# Journaux d'exécution
+*.log
+__pycache__/
+Projet_Hadoop_Spark_Validation_Bloc1.pdf

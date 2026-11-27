@@ -1,0 +1,125 @@
+{
+  "train": 2216556,
+  "test": 553837,
+  "complet": {
+    "variables": [
+      "amount",
+      "oldbalanceOrg",
+      "newbalanceOrig",
+      "oldbalanceDest",
+      "newbalanceDest",
+      "errorBalanceOrig",
+      "errorBalanceDest",
+      "is_transfer",
+      "hour_of_day",
+      "is_night",
+      "orig_tx_hour",
+      "dest_tx_hour",
+      "dest_nb_past",
+      "amount_dev_dest"
+    ],
+    "logistic_regression": {
+      "auc_roc": 0.9798402966556279,
+      "auc_pr": 0.6025802161590539,
+      "recall": 0.8993563487419544,
+      "precision": 0.0498443377870022,
+      "TP": 1537,
+      "FN": 172,
+      "FP": 29299
+    },
+    "random_forest": {
+      "auc_roc": 0.9988082908141549,
+      "auc_pr": 0.9961644119823735,
+      "recall": 0.9970743124634289,
+      "precision": 0.9826989619377162,
+      "TP": 1704,
+      "FN": 5,
+      "FP": 30,
+      "top_importances": {
+        "errorBalanceOrig": 0.4519923620163745,
+        "oldbalanceOrg": 0.1781981970919488,
+        "newbalanceOrig": 0.10708148208953615,
+        "newbalanceDest": 0.07407958955057344,
+        "errorBalanceDest": 0.044217595410478525
+      }
+    }
+  },
+  "sans_erreurs_de_solde": {
+    "variables": [
+      "amount",
+      "oldbalanceOrg",
+      "newbalanceOrig",
+      "oldbalanceDest",
+      "newbalanceDest",
+      "is_transfer",
+      "hour_of_day",
+      "is_night",
+      "orig_tx_hour",
+      "dest_tx_hour",
+      "dest_nb_past",
+      "amount_dev_dest"
+    ],
+    "logistic_regression": {
+      "auc_roc": 0.9798415450834986,
+      "auc_pr": 0.602579394105829,
+      "recall": 0.8993563487419544,
+      "precision": 0.0498443377870022,
+      "TP": 1537,
+      "FN": 172,
+      "FP": 29299
+    },
+    "random_forest": {
+      "auc_roc": 0.9970882947496067,
+      "auc_pr": 0.8762620933867858,
+      "recall": 0.9736688121708601,
+      "precision": 0.13870134200216722,
+      "TP": 1664,
+      "FN": 45,
+      "FP": 10333,
+      "top_importances": {
+        "oldbalanceOrg": 0.4079967633160185,
+        "newbalanceDest": 0.1697526805815896,
+        "amount": 0.09988055939350629,
+        "hour_of_day": 0.07164065153978191,
+        "oldbalanceDest": 0.069907847143273
+      }
+    }
+  },
+  "sans_aucune_variable_de_solde": {
+    "variables": [
+      "amount",
+      "is_transfer",
+      "hour_of_day",
+      "is_night",
+      "orig_tx_hour",
+      "dest_tx_hour",
+      "dest_nb_past",
+      "amount_dev_dest"
+    ],
+    "logistic_regression": {
+      "auc_roc": 0.8629993731620343,
+      "auc_pr": 0.05731393197251484,
+      "recall": 0.7437097717963721,
+      "precision": 0.019901977670951882,
+      "TP": 1271,
+      "FN": 438,
+      "FP": 62592
+    },
+    "random_forest": {
+      "auc_roc": 0.9416837064706904,
+      "auc_pr": 0.38512647041433623,
+      "recall": 0.8349912229373903,
+      "precision": 0.047587287824724045,
+      "TP": 1427,
+      "FN": 282,
+      "FP": 28560,
+      "top_importances": {
+        "dest_nb_past": 0.2541285728596228,
+        "hour_of_day": 0.2071556259382136,
+        "is_transfer": 0.18837584680272546,
+        "amount_dev_dest": 0.15628894769995777,
+        "amount": 0.14020122086476458
+      }
+    }
+  }
+}
